@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+*.log
+.vscode/
+.idea/
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
