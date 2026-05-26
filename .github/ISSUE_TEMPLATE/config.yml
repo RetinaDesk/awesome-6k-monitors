@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: RetinaDesk reviews and buyer's guide
+    url: https://retinadesk.com
+    about: In-depth reviews and recommendations for 5K and 6K monitors on Mac.
+  - name: Discussions
+    url: https://github.com/RetinaDesk/awesome-6k-monitors/discussions
+    about: Ask questions and share setups with the community.

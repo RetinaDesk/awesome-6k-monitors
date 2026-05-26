@@ -1,0 +1,95 @@
+name: Suggest a 6K monitor
+description: Propose a new 6K monitor entry for the list.
+title: "[New monitor] <manufacturer> <model>"
+labels: ["new-monitor", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping curate this list. Please provide verifiable specs from the manufacturer's product page or a reputable review.
+
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+      placeholder: e.g. Apple, LG, Samsung, Dell, ASUS, BenQ, Acer
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Model name and SKU
+      placeholder: e.g. ASUS ProArt Display 5K PA27JCV
+    validations:
+      required: true
+
+  - type: input
+    id: product-url
+    attributes:
+      label: Manufacturer product page URL
+      description: Must be the canonical manufacturer URL. No affiliate links or tracking parameters.
+      placeholder: https://www.example.com/product
+    validations:
+      required: true
+
+  - type: input
+    id: resolution
+    attributes:
+      label: Native resolution
+      placeholder: e.g. 6016x3384
+    validations:
+      required: true
+
+  - type: input
+    id: panel
+    attributes:
+      label: Panel type and refresh rate
+      placeholder: e.g. IPS, 60 Hz / IPS Black, 120 Hz / mini-LED
+    validations:
+      required: true
+
+  - type: input
+    id: connectivity
+    attributes:
+      label: Mac-relevant connectivity
+      description: Thunderbolt version, USB-C with DisplayPort Alt mode, power delivery wattage.
+      placeholder: e.g. Thunderbolt 4 with 96W PD, daisy-chain out, HDMI 2.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: features
+    attributes:
+      label: Notable features
+      description: Webcam, speakers, KVM, HDR, color gamut coverage, macOS-specific modes, etc.
+    validations:
+      required: false
+
+  - type: input
+    id: msrp
+    attributes:
+      label: MSRP (USD)
+      placeholder: e.g. $1,599
+    validations:
+      required: false
+
+  - type: input
+    id: year
+    attributes:
+      label: Year released
+      placeholder: e.g. 2024
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: I verified the product is currently available or clearly noted it as discontinued or upcoming.
+          required: true
+        - label: The URL above is the manufacturer's own canonical page (no affiliate, no tracking parameters).
+          required: true
+        - label: I am willing to open a pull request adding this entry, or am happy for a maintainer to do so.
+          required: true
